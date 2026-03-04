@@ -1,4 +1,4 @@
-import{r as zs,j as xo}from"./index-Bix0Ocsn.js";/**
+import{r as zs,j as xo}from"./index-IcC2Pk2X.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT
